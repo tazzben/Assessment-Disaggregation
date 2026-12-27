@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the published article."
+title: "Assessment Disaggregation"
+type: software
+authors:
+  - family-names: Smith
+    given-names: Ben O.
+    orcid: "https://orcid.org/0000-0003-1286-0852"
+    email: "ben@bensresearch.com"
+repository-code: "https://github.com/tazzben/Assessment-Disaggregation"
+url: "https://www.assessmentdisaggregation.org/"
+license: MIT
+version: "1.8.1"
+date-released: "2026-10-05"
+abstract: "Measure learning using a scientifically validated method using pretest and posttest files."
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Smith
+      given-names: Ben O.
+      orcid: "https://orcid.org/0000-0003-1286-0852"
+  title: "Assessment disaggregation: A new tool to calculate learning types from nearly any exam platform, including online systems"
+  journal: "The Journal of Economic Education"
+  year: 2022
+  month: 2
+  volume: "53"
+  issue: "2"
+  start: "194"
+  end: "195"
+  doi: "10.1080/00220485.2022.2038321"
