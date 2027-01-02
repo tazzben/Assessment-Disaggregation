@@ -206,8 +206,9 @@ const questionAnalysis = (db, filename, summary = false) => {
             }
         ]
     });
-    csvWriter.writeRecords(exportArray).then(() => {
+    return csvWriter.writeRecords(exportArray).then(() => {
         console.log('...Done');
+        return exportArray;
     });
 };
 
@@ -446,8 +447,9 @@ const studentAnalysis = (db, filename, group = false, summary = false) => {
         header: header
     });
 
-    csvWriter.writeRecords(exportArray).then(() => {
+    return csvWriter.writeRecords(exportArray).then(() => {
         console.log('...Done');
+        return exportArray;
     });
 };
 
@@ -499,8 +501,9 @@ const unMatchedStudentResults = (db, filename, summary = false) => {
         ]
     });
 
-    csvWriter.writeRecords(exportArray).then(() => {
+    return csvWriter.writeRecords(exportArray).then(() => {
         console.log('...Done');
+        return exportArray;
     });
 };
 
@@ -560,8 +563,9 @@ const unMatchedExamResults = (db, filename, summary = false) => {
         ]
     });
 
-    csvWriter.writeRecords(exportArray).then(() => {
+    return csvWriter.writeRecords(exportArray).then(() => {
         console.log('...Done');
+        return exportArray;
     });
 };
 

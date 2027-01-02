@@ -185,7 +185,7 @@ const detectFormat = (filename, callback) => {
                     canvasNewQuizzesData: canvasNewQuizzesData
                 });
             } else {
-                callback({});
+                callback({ canvasData: [], canvasNewQuizzesData: [] });
             }
         });
 };

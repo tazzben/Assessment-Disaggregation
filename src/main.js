@@ -15,6 +15,12 @@ const {
 
 if (require('electron-squirrel-startup')) app.quit();
 
+// Headless MCP server over stdio; none of the windows or menus below are created.
+if (process.argv.includes('--mcp')) {
+  require('./mcp.js')(app);
+  return;
+}
+
 const autoUpdate = () => {
   if (!(app.isPackaged)){
     return;
